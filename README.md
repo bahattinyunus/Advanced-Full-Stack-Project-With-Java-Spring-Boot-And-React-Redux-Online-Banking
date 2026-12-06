@@ -96,3 +96,7 @@ React, Redux, Thunk usage. JavaScript experiences. Communication with backend. C
 - [@Berko01](https://github.com/Berko01) design and development.
 
   
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
